@@ -1,0 +1,11 @@
+.env.local
+.next/
+node_modules/
+.out/
+.DS_Store
+.vscode/
+.idea/
+npm-debug.log*
+yarn-error.log*
+coverage/
+dist/
